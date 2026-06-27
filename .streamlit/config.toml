@@ -1,12 +1,17 @@
 [theme]
-primaryColor = "#3498db"
-backgroundColor = "#f8f9fa"
-secondaryBackgroundColor = "#e8eaed"
-textColor = "#262730"
+primaryColor = "#6366f1"
+backgroundColor = "#0f172a"
+secondaryBackgroundColor = "#1e293b"
+textColor = "#f1f5f9"
 font = "sans serif"
 
 [client]
 showErrorDetails = true
+maxMessageSize = 200
 
 [logger]
 level = "info"
+
+[ui]
+hideTopBar = false
+hideSidebarNav = false
